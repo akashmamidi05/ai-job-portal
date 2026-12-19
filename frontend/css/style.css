@@ -1,0 +1,374 @@
+
+/* =================================
+   1. Global Reset
+================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    line-height: 1.6;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* =================================
+   2. Header and Navigation
+================================= */
+
+header {
+    background-color: #142b52;
+    color: white;
+    padding: 20px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+/* =================================
+   3. Hero Section
+================================= */
+
+.hero {
+    background-color: #edf3ff;
+    text-align: center;
+    padding: 70px 5%;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: #142b52;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #64748b;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* =================================
+   4. Search Form
+================================= */
+
+#search-form {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    flex: 1;
+    min-width: 180px;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #6a86b1;
+}
+
+input,
+select {
+    width: 100%;
+    height: 45px;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #141414;
+}
+
+#search-form button {
+    height: 45px;
+}
+
+/* =================================
+   5. Featured Jobs Section
+================================= */
+
+#jobs {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 45px 5%;
+}
+
+#jobs h2 {
+    font-size: 28px;
+    color: #142b52;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* =================================
+   6. CSS Grid Layout
+================================= */
+
+.job-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* =================================
+   7. Job Card Styling
+================================= */
+
+.job-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.job-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.job-type {
+    align-self: flex-start;
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.job-card h3 {
+    color: #142b52;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.job-card p {
+    color: #475569;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.job-card .salary {
+    color: #15803d;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.job-card h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* =================================
+   8. Skills
+================================= */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.skills li {
+    background-color: #f1f5f9;
+    color: #475569;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* =================================
+   9. Buttons
+================================= */
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #153a38;
+}
+
+.job-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.job-actions button {
+    flex: 1;
+}
+
+.save-btn {
+    background-color: rgb(255, 255, 255);
+    color: #2563eb;
+    border: 1px solid #2563eb;
+}
+
+.save-btn:hover {
+    background-color: #5f9b87;
+}
+
+/* =================================
+   10. Footer
+================================= */
+
+footer {
+    background-color: #142b52;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+/* =================================
+   11. Tablet Responsive Design
+================================= */
+
+@media (max-width: 900px) {
+
+    .job-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+}
+
+/* =================================
+   12. Mobile Responsive Design
+================================= */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    #search-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-group {
+        min-width: 0;
+    }
+
+    .job-list {
+        grid-template-columns: 1fr;
+    }
+
+    #jobs {
+        padding: 30px 20px;
+    }
+
+    .job-card {
+        padding: 20px;
+    }
+
+}

@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Job Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <h1>AI Job Portal</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#jobs">Jobs</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <h2>Find Your Dream Job</h2>
+
+            <p>Discover opportunities and build your career.</p>
+
+            <!-- Search Form -->
+            <form id="search-form" method="get" action="index.html">
+
+                <div class="form-group">
+                    <label for="keyword">Job Title or Skill</label>
+
+                    <input
+                        type="text"
+                        id="keyword"
+                        name="keyword"
+                        placeholder="Enter job title or skill"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Location</label>
+
+                    <select id="location" name="location">
+                        <option value="">All Locations</option>
+                        <option value="Hyderabad">Hyderabad</option>
+                        <option value="Bangalore">Bangalore</option>
+                        <option value="Chennai">Chennai</option>
+                        <option value="Pune">Pune</option>
+                        <option value="Remote">Remote</option>
+                    </select>
+                </div>
+
+                <button type="submit">Search Jobs</button>
+
+            </form>
+
+        </section>
+
+        <!-- Featured Jobs -->
+        <section id="jobs">
+
+            <h2>Featured Jobs</h2>
+
+            <p class="section-description">
+                Explore the latest career opportunities.
+            </p>
+
+            <div class="job-list">
+
+                <!-- Job Card 1 -->
+                <article class="job-card">
+
+                    <span class="job-type">Full-time</span>
+
+                    <h3>Java Developer</h3>
+
+                    <p>Company: Tech Solutions</p>
+                    <p>Location: Hyderabad</p>
+
+                    <p class="salary">Salary: ₹4 - 6 LPA</p>
+
+                    <h4>Required Skills</h4>
+
+                    <ul class="skills">
+                        <li>Core Java</li>
+                        <li>Spring Boot</li>
+                        <li>MySQL</li>
+                    </ul>
+
+                    <div class="job-actions">
+                        <button type="button">Apply Now</button>
+
+                        <button type="button" class="save-btn">
+                            Save Job
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- Job Card 2 -->
+                <article class="job-card">
+
+                    <span class="job-type">Full-time</span>
+
+                    <h3>React Developer</h3>
+
+                    <p>Company: Digital Systems</p>
+                    <p>Location: Bangalore</p>
+
+                    <p class="salary">Salary: ₹5 - 8 LPA</p>
+
+                    <h4>Required Skills</h4>
+
+                    <ul class="skills">
+                        <li>React</li>
+                        <li>JavaScript</li>
+                        <li>CSS</li>
+                    </ul>
+
+                    <div class="job-actions">
+                        <button type="button">Apply Now</button>
+
+                        <button type="button" class="save-btn">
+                            Save Job
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- Job Card 3 -->
+                <article class="job-card">
+
+                    <span class="job-type">Full-time</span>
+
+                    <h3>Python Developer</h3>
+
+                    <p>Company: Cloud Technologies</p>
+                    <p>Location: Remote</p>
+
+                    <p class="salary">Salary: ₹4 - 7 LPA</p>
+
+                    <h4>Required Skills</h4>
+
+                    <ul class="skills">
+                        <li>Python</li>
+                        <li>Django</li>
+                        <li>SQL</li>
+                    </ul>
+
+                    <div class="job-actions">
+                        <button type="button">Apply Now</button>
+
+                        <button type="button" class="save-btn">
+                            Save Job
+                        </button>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 AI Job Portal. All rights reserved.</p>
+        <p>Connecting Talent with Opportunities</p>
+    </footer>
+
+</body>
+
+</html>
